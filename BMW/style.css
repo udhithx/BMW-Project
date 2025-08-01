@@ -1,0 +1,164 @@
+   *{
+        margin: 0;
+    }
+    .Main1{
+        width: 100vw;
+        height: 100vh;
+        background-color: black;
+        position: relative;
+    }
+    .sub11{
+        width: 30vw;
+        height: 100vh;
+        background-color: blueviolet;
+        position: absolute;
+        right: 0vw;
+        top: 0vw;
+    }
+    .sub11 img{
+        width: 30vw;
+        height: 100vh;
+    }
+    .sub12 img{
+        width: 150px;
+    }
+    .sub12{
+        position: absolute;
+        top: 50px;
+        left: 60px;
+    }
+    .sub13{
+        opacity: 0;
+        width: 40vw;
+        height: 40vh;
+        position: absolute;
+        left: 25vw;
+        top: 40vh;
+        font-size: 70px;
+        text-align: center;
+        color: white;
+        transition: all 1s ease-in-out;
+    }
+    .Main1:hover .sub13{
+        opacity: 1;
+        left: 15;
+        top: 30;
+    }
+    span{
+        color: deepskyblue;
+        transition: all 0.5s ease-in-out;
+    }
+    .sub14{
+        position: absolute;
+        font-size: xx-large;
+        top: 270px;
+        left: 60px;
+        pointer-events: painted;
+
+    }
+    .sub14 tr td a{
+        color: white;
+        text-decoration: none;
+    }
+
+    .sub14 a:hover{
+        justify-content: center;
+        color: deepskyblue;
+    }
+    .sub14 td {
+        padding-bottom: 40px;
+        color: white;
+        transition: all 0.5s ease-in-out;
+    }
+    .sub14 td:hover{
+        padding-left: 30px;
+        color: deepskyblue;
+    }
+    .sub13:hover span{
+        color: white;
+    }
+    .sub13:hover{
+        color: deepskyblue;
+        transition: all 1s ease-in-out;
+    }
+    .Main2{
+        position: absolute;
+        width: 100vw;
+        height: 100vh;
+        background-color: rgb(0, 0, 0);
+    }
+    .sub21{
+        width: 40vw;
+        height: 40vh;
+        position: absolute;
+        top: 30vh;
+        right: 20vw;
+        font-size: x-large;
+        color: white;
+        text-align: center;
+        opacity: 0;
+        transition: all 0.5s ease-in;
+    }
+    .sub22{
+        opacity: 0;
+        z-index: 1;
+        width: 30vw;
+        height: 40vh;
+        position: absolute;
+        top: 50vh;
+        left: 5vh;
+        border-radius: 30px;
+        transition: all 0.5s ease;
+    }
+    .sub23{
+        opacity: 0;
+        width: 30vw;
+        height: 40vh;
+        position: absolute;
+        top: 30vh;
+        left: 5vh;
+        border-radius: 30px;
+        transition: all 0.5s ease;
+    }
+
+    .sub24{
+        opacity: 0;
+        width: 30vw;
+        height: 40vh;
+        position: absolute;
+        top: 50vh;
+        left: 5vh;
+        border-radius: 30px;
+        transition: all 0.5s ease;
+    }
+    .images img{
+        width: 100%;
+        height: 100%;
+        border-radius: 30px;
+    }
+    .images:hover{
+        transform: scale(1.1);
+        z-index: 2;
+    }
+    .Main2:hover .sub21{
+        opacity: 1;
+        top: 30vh;
+        right: 10vw;
+    }
+    .Main2:hover .sub22{
+        opacity: 1;
+        top: 30vh;
+        transition-delay: 0.5s;
+        z-index: 1;
+    }
+    .Main2:hover .sub23{
+        opacity: 1;
+        top: 10vh;
+        transition-delay: 0.1s;
+    }
+    .Main2:hover .sub24{
+        opacity: 1;
+        top: 50vh;
+        transition-delay: 1s;
+    }
+    
